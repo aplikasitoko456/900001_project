@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Informasi Akuntansi PT Jayapura Transport",
+  "description": "Sistem Informasi Akuntansi dan Akuntan Profesional AI untuk pengelolaan pengiriman BBM PT. Jayapura Transport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
